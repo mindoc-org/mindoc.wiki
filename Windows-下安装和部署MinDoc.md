@@ -19,7 +19,7 @@ CREATE DATABASE mindoc_db  DEFAULT CHARSET utf8mb4 COLLATE utf8mb4_general_ci;
 ```
 --------------------------------------------------------------------
 
-如果你使用的是 sqlite 数据库，请将 conf/app.conf 中的数据库配置成如下：
+如果你使用的是 sqlite 数据库，请将 conf/app.conf 中的数据库配置成如下,系统会自动创建 sqlite 数据库文件：
 
 ```
 db_adapter=sqlite3
@@ -32,7 +32,7 @@ db_database=mindoc_db
 
 ```ini
 #数据库配置
-
+db_adapter=mysql
 #mysql数据库的IP
 db_host=127.0.0.1
         
