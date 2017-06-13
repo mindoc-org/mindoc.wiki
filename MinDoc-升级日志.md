@@ -11,6 +11,17 @@
 - 优化 当网站名称过长时部分隐藏
 - 优化 优化编辑器添加文档文本描述
 
+**更新方法：**
+
+下载后，覆盖即可；强烈建议升级前备份数据库和文件。
+
+如果不是从 v0.3 版本升级，请覆盖后执行以下命令：
+
+windows => `godoc_windows_amd64.exe install` `godoc_windows_amd64.exe migrate`
+
+linux => `./godoc_linux_amd64 install` `./godoc_linux_amd64 migrate` 
+
+如果看到 `update successed.` 表示升级成功。
 
 ### v0.4 更新日志
 
