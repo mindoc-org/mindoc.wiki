@@ -1,10 +1,10 @@
 **如果你的服务器上没有安装golang程序请手动设置一个环境变量如下：键名为 ZONEINFO，值为MinDoc跟目录下的/lib/time/zoneinfo.zip 绝对路径。**
 
-如果下载的压缩包中不存在该文件，请从 https://github.com/lifei6671/godoc/blob/master/lib/time/zoneinfo.zip?raw=true 下载
+如果下载的压缩包中不存在该文件，请从 https://github.com/lifei6671/mindoc/blob/master/lib/time/zoneinfo.zip?raw=true 下载
 
 **第一步 下载可执行文件**
 
-请从 [https://github.com/lifei6671/godoc/releases](https://github.com/lifei6671/godoc/releases)  下载最新版的可执行文件，一般文件名为 godoc_windows_amd.zip .
+请从 [https://github.com/lifei6671/mindoc/releases](https://github.com/lifei6671/mindoc/releases)  下载最新版的可执行文件，一般文件名为 mindoc_windows_amd.zip .
 
 **第二步 解压压缩包**
 
@@ -51,14 +51,14 @@ db_password=123456
 在 MinDoc 根目录下使用命令行执行如下命令，用于初始化数据库：
 
 ```bash
-godoc_windows_amd64.exe install
+mindoc_windows_amd64.exe install
 ```
 
 **第五步 启动程序**
 
-如果你设置了环境变量，但是没有重启电脑，请在cmd命令行启动 godoc_windows_amd64.exe 程序。
+如果你设置了环境变量，但是没有重启电脑，请在cmd命令行启动 mindoc_windows_amd64.exe 程序。
 
-如果你设置了环境变量，并且重启了电脑，双击 godoc_windows_amd64.exe 即可。
+如果你设置了环境变量，并且重启了电脑，双击 mindoc_windows_amd64.exe 即可。
 
 稍等一分钟，程序会自动初始化数据库，并创建一个超级管理员账号：admin 密码：123456
 
@@ -89,7 +89,7 @@ server {
     location ~ .*\.(ttf|woff2|eot|otf|map|swf|svg|gif|jpg|jpeg|bmp|png|ico|txt|js|css)$ {
     
         #此处将路径执行 MinDoc 的跟目录
-        root "/var/go/godoc";
+        root "/var/go/mindoc";
         expires 30m;
     }
     
