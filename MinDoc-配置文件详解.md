@@ -33,7 +33,7 @@ sessionproviderconfig=./logs
 timezone = Asia/Shanghai
 
 ####################数据库配置###########################
-#支持MySQL和sqlite3两种数据库，如果是sqlite3 则 db_database 标识数据库的物理目录，请在你本地的配置文件中选择一个，要么是msyql要么是sqlite3
+#支持MySQL和sqlite3两种数据库，如果是sqlite3 则 db_database 标识数据库的物理目录，请在你本地的配置文件中选择一个，要么是msyql要么是sqlite3，只能二选一
 db_adapter=mysql|sqlite3
 db_host=127.0.0.1
 db_port=3306
