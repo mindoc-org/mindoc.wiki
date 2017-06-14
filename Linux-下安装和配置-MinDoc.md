@@ -1,21 +1,21 @@
 **如果你的服务器上没有安装golang程序请手动设置一个环境变量如下：键名为 ZONEINFO，值为MinDoc跟目录下的/lib/time/zoneinfo.zip 绝对路径。**
 
-如果下载的压缩包中不存在该文件，请从 https://github.com/lifei6671/godoc/blob/master/lib/time/zoneinfo.zip?raw=true 下载
+如果下载的压缩包中不存在该文件，请从 https://github.com/lifei6671/mindoc/blob/master/lib/time/zoneinfo.zip?raw=true 下载
 
 不会修改Linux 环境变量的请移步： [http://jingyan.baidu.com/article/ea24bc399a73bcda62b33104.html](http://jingyan.baidu.com/article/ea24bc399a73bcda62b33104.html)
 
 **第一步 下载可执行文件**
 
-请从 [https://github.com/lifei6671/godoc/releases](https://github.com/lifei6671/godoc/releases)  下载最新版的可执行文件，一般文件名为 godoc_linux_amd.tar.gz 或 godoc_linux_amd64.zip 。
+请从 [https://github.com/lifei6671/mindoc/releases](https://github.com/lifei6671/mindoc/releases)  下载最新版的可执行文件，一般文件名为 mindoc_linux_amd.tar.gz 或 mindoc_linux_amd64.zip 。
 
 **第二步 解压压缩包**
 
 请将刚才下载的文件解压，请执行如下命令解压：
 
 ```bash
-tar -xzvf godoc_linux_amd64.tar.gz
+tar -xzvf mindoc_linux_amd64.tar.gz
 或
-unzip godoc_linux_amd64.zip
+unzip mindoc_linux_amd64.zip
 ```
 
 **第三步 创建数据库**
@@ -64,7 +64,7 @@ db_password=123456
 在 MinDoc 根目录下使用命令行执行如下命令，用于初始化数据库：
 
 ```bash
-./godoc_linux_amd64 install
+./mindoc_linux_amd64 install
 ```
 
 
@@ -74,10 +74,10 @@ db_password=123456
 
 ```bash
 #修改可执行权限
-chmod +x godoc_linux_amd64
+chmod +x mindoc_linux_amd64
 
 #启动程序
-./godoc_linux_amd64
+./mindoc_linux_amd64
 ```
 
 稍等一分钟，程序会自动初始化数据库，并创建一个超级管理员账号：admin 密码：123456
