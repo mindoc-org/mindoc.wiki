@@ -9,6 +9,7 @@
 - [使用Nginx做反向代理](https://github.com/lifei6671/mindoc/wiki/%E4%BD%BF%E7%94%A8Nginx%E5%81%9A%E5%8F%8D%E5%90%91%E4%BB%A3%E7%90%86)
 - [MinDoc 升级日志](https://github.com/lifei6671/mindoc/wiki/%E5%8D%87%E7%BA%A7%E6%97%A5%E5%BF%97)
 - [MinDoc 本地编译](https://github.com/lifei6671/mindoc/wiki/MinDoc-%E7%BC%96%E8%AF%91%E5%AE%89%E8%A3%85)
+- [以服务的方式运行MinDoc](https://github.com/lifei6671/mindoc/wiki/%E4%BB%A5%E6%9C%8D%E5%8A%A1%E7%9A%84%E6%96%B9%E5%BC%8F%E8%BF%90%E8%A1%8CMinDoc)
 ----------------------------------
 
 官网： [https://www.iminho.me](https://www.iminho.me)
