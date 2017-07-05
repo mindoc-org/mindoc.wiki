@@ -54,13 +54,13 @@ db_password=123456
 mindoc_windows_amd64.exe install
 ```
 
+稍等一分钟，程序会自动初始化数据库，并创建一个超级管理员账号：`admin` 密码：`123456`
+
 **第五步 启动程序**
 
 如果你设置了环境变量，但是没有重启电脑，请在cmd命令行启动 mindoc_windows_amd64.exe 程序。
 
 如果你设置了环境变量，并且重启了电脑，双击 mindoc_windows_amd64.exe 即可。
-
-稍等一分钟，程序会自动初始化数据库，并创建一个超级管理员账号：admin 密码：123456
 
 此时访问 http://localhost:8181 就能访问 MinDoc 了。
 
