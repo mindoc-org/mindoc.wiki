@@ -67,6 +67,7 @@ db_password=123456
 ./mindoc_linux_amd64 install
 ```
 
+稍等一分钟，程序会自动初始化数据库，并创建一个超级管理员账号：`admin` 密码：`123456`
 
 **第五步 启动程序**
 
@@ -79,8 +80,6 @@ chmod +x mindoc_linux_amd64
 #启动程序
 ./mindoc_linux_amd64
 ```
-
-稍等一分钟，程序会自动初始化数据库，并创建一个超级管理员账号：admin 密码：123456
 
 此时访问 http://localhost:8181 就能访问 MinDoc 了。
 
