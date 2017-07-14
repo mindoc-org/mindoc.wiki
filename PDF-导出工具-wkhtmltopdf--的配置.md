@@ -29,3 +29,7 @@ wkhtmltopdf=D:/Program Files/wkhtmltopdf/bin/wkhtmltopdf.exe
 ```
 
 配置完后请重启程序。
+
+## Linux下解决中文不显示问题
+
+将Windows上的宋体上传到服务器/usr/share/fonts/里/usr/share/fonts/chinese/TrueType/simsun.ttc
