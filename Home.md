@@ -15,7 +15,7 @@
 ----------------------------------
 ### 其他用户分享
 
--[接口文档管理系统mindoc安装手册](http://www.cnblogs.com/gyjx2016/p/7199750.html)
+- [接口文档管理系统mindoc安装手册](http://www.cnblogs.com/gyjx2016/p/7199750.html)
 
 ----------------------------------
 官网： [https://www.iminho.me](https://www.iminho.me)
