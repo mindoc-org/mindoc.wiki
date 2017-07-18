@@ -1,3 +1,5 @@
+### 官方手册
+
 - [Linux 下安装和使用 MinDoc](https://github.com/lifei6671/mindoc/wiki/Linux-%E4%B8%8B%E5%AE%89%E8%A3%85%E5%92%8C%E9%85%8D%E7%BD%AE-MinDoc)
 - [Windows 下安装和使用 MinDoc](https://github.com/lifei6671/mindoc/wiki/Windows-%E4%B8%8B%E5%AE%89%E8%A3%85%E5%92%8C%E9%83%A8%E7%BD%B2MinDoc)
 - [Active Directory/LDAP配置](https://github.com/lifei6671/mindoc/wiki/Active-Directory-LDAP%E9%85%8D%E7%BD%AE)
@@ -11,7 +13,11 @@
 - [MinDoc 本地编译](https://github.com/lifei6671/mindoc/wiki/MinDoc-%E7%BC%96%E8%AF%91%E5%AE%89%E8%A3%85)
 - [以服务的方式运行MinDoc](https://github.com/lifei6671/mindoc/wiki/%E4%BB%A5%E6%9C%8D%E5%8A%A1%E7%9A%84%E6%96%B9%E5%BC%8F%E8%BF%90%E8%A1%8CMinDoc)
 ----------------------------------
+### 其他用户分享
 
+-[接口文档管理系统mindoc安装手册](http://www.cnblogs.com/gyjx2016/p/7199750.html)
+
+----------------------------------
 官网： [https://www.iminho.me](https://www.iminho.me)
 
 演示： [http://doc.iminho.me](http://doc.iminho.me)
