@@ -4,6 +4,8 @@
 
 不会修改Linux 环境变量的请移步： [http://jingyan.baidu.com/article/ea24bc399a73bcda62b33104.html](http://jingyan.baidu.com/article/ea24bc399a73bcda62b33104.html)
 
+在某些低版本的linux上可能需要将glibc库升级到2.14版本。
+
 **第一步 下载可执行文件**
 
 请从 [https://github.com/lifei6671/mindoc/releases](https://github.com/lifei6671/mindoc/releases)  下载最新版的可执行文件，一般文件名为 mindoc_linux_amd.tar.gz 或 mindoc_linux_amd64.zip 。
