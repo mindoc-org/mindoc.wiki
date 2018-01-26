@@ -1,0 +1,18 @@
+在 MinDoc 0.7 以及以上版本，导出功能由calibre实现。该程序是基于python的电子书制作软件，可导出多种文档格式。
+
+目前MinDoc 支持导出 `PDF`、`EPUB`、`MOBI`、`Word` 四种格式。
+
+感谢 @TruthHun 提供的解决方案： [https://github.com/TruthHun/converter](https://github.com/TruthHun/converter)
+
+Calibre 的配置与按照请参考官方文档：
+
+- 下载地址：[https://calibre-ebook.com/download](https://calibre-ebook.com/download)
+- 根据自己的系统安装对应的calibre（需要注意的是，calibre要安装3.x版本的，2.x版本的功能不是很强大。反正安装最新的就好。）
+- 安装完calibre之后，将calibre加入到系统环境变量中，执行下面的命令之后显示3.x的版本即表示安装成功。
+
+```
+ebook-convert --version
+```
+MinDoc 默认会在系统临时目录生成需要导出的文件，生成目标文件后，会将目标文件复制到 `MinDoc 根目录/uploads/books/项目ID/` 中，并缓存。
+
+在项目有最新版发布时，会删除已缓存的文件，下次导出会再次缓存。
