@@ -4,6 +4,7 @@
 - 新增 实现上传文件大小限制
 - 新增 实现自动发布功能 [#129](https://github.com/lifei6671/mindoc/issues/129)
 - 新增 项目自动发布，在项目设置中可以开启，开启后项目会在保存时自动发布。
+- 新增 文档中的图片可以点击查看大图
 - 优化 基于 Quill 重新实现的富文本编辑器 [#105](https://github.com/lifei6671/mindoc/issues/105)
 - 优化 基于 Calibre 实现的 `PDF`、`EPUB`、`MOBI`、`Word` 文档导出。 [#53](https://github.com/lifei6671/mindoc/issues/53)
 - 优化 登录时密码框错误提示不消失问题
