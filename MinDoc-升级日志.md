@@ -1,3 +1,22 @@
+## v0.7 更新日志
+
+- 新增 实现上传文件不限制后缀 [#173](https://github.com/lifei6671/mindoc/issues/173)
+- 新增 实现上传文件大小限制
+- 新增 实现自动发布功能 [#129](https://github.com/lifei6671/mindoc/issues/129)
+- 新增 项目自动发布，在项目设置中可以开启，开启后项目会在保存时自动发布。
+- 优化 基于 Quill 重新实现的富文本编辑器 [#105](https://github.com/lifei6671/mindoc/issues/105)
+- 优化 基于 Calibre 实现的 `PDF`、`EPUB`、`MOBI`、`Word` 文档导出。 [#53](https://github.com/lifei6671/mindoc/issues/53)
+- 优化 登录时密码框错误提示不消失问题
+- 优化 网站首页限制网站title
+- 修复 切换文档上传附件混乱的BUG [#180](https://github.com/lifei6671/mindoc/issues/180)
+- 修复 无法清空文档标识的BUG
+- 修复 Beego默认读取1000条数据问题 [#206](https://github.com/lifei6671/mindoc/issues/206)
+- 修复 密码不能为空提示框BUG [#205](https://github.com/lifei6671/mindoc/issues/205)
+- 修复 复杂邮箱地址无法验证的BUG [#199](https://github.com/lifei6671/mindoc/issues/199)
+- 修复 分页BUG [#167](https://github.com/lifei6671/mindoc/issues/167)
+- 修复 网站标题过长导致的搜索框换行的问题 [#150](https://github.com/lifei6671/mindoc/issues/150) [#118](https://github.com/lifei6671/mindoc/issues/118)
+- 修复 无法清空文档标识的问题 [#157](https://github.com/lifei6671/mindoc/issues/157)
+
 ### v0.6 更新日志
 
 - 新增 标签功能，可以根据标签组织项目
