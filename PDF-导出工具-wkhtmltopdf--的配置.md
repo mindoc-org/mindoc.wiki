@@ -1,3 +1,4 @@
+**适用于MinDoc0.6一下版本**
 导出 pdf 格式文档使用的是 wkhtmltopdf 工具，工具下载地址为：[https://wkhtmltopdf.org/downloads.html](https://wkhtmltopdf.org/downloads.html)。
 
 ### Windows 下配置
