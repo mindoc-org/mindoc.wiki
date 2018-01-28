@@ -19,7 +19,7 @@ MinDoc 默认会在系统临时目录生成需要导出的文件，生成目标�
 
 linux下安装Calibre需要依赖 `python2.6`、`libstdc++.so.6.0.17`、`GLIBC 2.17`。
 
-确包已正确安装上述依赖，再执行一下命令安装Calibre：
+确保已正确安装上述依赖，再执行一下命令安装Calibre：
 
 ```
 sudo -v && wget -nv -O- https://download.calibre-ebook.com/linux-installer.py | sudo python -c "import sys; main=lambda:sys.stderr.write('Download failed\n'); exec(sys.stdin.read()); main()"
