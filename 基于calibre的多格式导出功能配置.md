@@ -27,3 +27,15 @@ sudo -v && wget -nv -O- https://download.calibre-ebook.com/linux-installer.py | 
 
 Windows 下安装请 [下载](https://calibre-ebook.com/download) 最新版本二进制文件安装即可。
 
+**已遇到的问题列表：**
+
+1、提示缺少libgl.so.1
+
+解决：尝试安装`sudo yum install libGL.so.1`或者`sudo yum install mesa-libGL`或者`sudo yum install Mesa-libGL-devel`.
+
+
+1、提示缺少 libXcomposit 
+
+解决：尝试执行`sudo yum install  libXcomposit`
+
+
