@@ -17,7 +17,7 @@ MinDoc 默认会在系统临时目录生成需要导出的文件，生成目标�
 
 在项目有最新版发布时，会删除已缓存的文件，下次导出会再次缓存。
 
-linux下安装Calibre需要依赖 `python2.6`、`libstdc++.so.6.0.17`、`GLIBC 2.17`。
+linux下安装Calibre需要依赖 `python2.6`、`libstdc++.so.6.0.17`、`GLIBC 2.17`、`libXcomposite`、`libGL`。
 
 确保已正确安装上述依赖，再执行一下命令安装Calibre：
 
