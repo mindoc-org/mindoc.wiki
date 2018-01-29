@@ -18,6 +18,19 @@
 - 修复 网站标题过长导致的搜索框换行的问题 [#150](https://github.com/lifei6671/mindoc/issues/150) [#118](https://github.com/lifei6671/mindoc/issues/118)
 - 修复 无法清空文档标识的问题 [#157](https://github.com/lifei6671/mindoc/issues/157)
 
+更新方法：
+
+下载后，覆盖即可；强烈建议升级前备份数据库和文件。
+
+请覆盖后执行以下命令：
+
+windows => mindoc_windows_amd64.exe install
+
+linux => ./mindoc_linux_amd64 install
+
+如果看到 Install Successfully! 表示升级成功。
+
+
 ### v0.6 更新日志
 
 - 新增 标签功能，可以根据标签组织项目
@@ -33,9 +46,9 @@
 
 请覆盖后执行以下命令：
 
-windows => `godoc_windows_amd64.exe install` 
+windows => `mindoc_windows_amd64.exe install` 
 
-linux => `./godoc_linux_amd64 install` 
+linux => `./mindoc_linux_amd64 install` 
 
 如果看到 `Install Successfully!` 表示升级成功。
 
