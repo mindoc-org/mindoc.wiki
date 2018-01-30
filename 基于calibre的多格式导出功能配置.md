@@ -34,8 +34,10 @@ Windows 下安装请 [下载](https://calibre-ebook.com/download) 最新版本�
 解决：尝试安装`sudo yum install libGL.so.1`或者`sudo yum install mesa-libGL`或者`sudo yum install Mesa-libGL-devel`.
 
 
-1、提示缺少 libXcomposit 
+2、提示缺少 libXcomposit 
 
 解决：尝试执行`sudo yum install  libXcomposit`
 
+3、Linux下解决中文不显示问题
 
+解决：将Windows上的宋体上传到服务器/usr/share/fonts/里/usr/share/fonts/chinese/TrueType/simsun.ttc
