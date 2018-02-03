@@ -1,3 +1,27 @@
+## v0.8 更新日志
+
+- 实现通过SSL、TSL发送邮件
+- 增加用户真实姓名字段
+- 优化项目列表显示
+- 实现限定文档历史记录数量
+- 优化部分页面的用户体验
+- 实现添加项目成员时下拉提示
+- 完善Dockerfile文件
+
+**更新方法**
+
+下载编译后的文件解压缩，覆盖到原目录。
+
+执行以下命令：
+
+windows => mindoc_windows_amd64.exe install
+
+linux => ./mindoc_linux_amd64 install
+
+如果看到 Install Successfully! 表示升级成功。
+
+**升级前请先备份原程序和数据库。**
+
 ## v0.7 更新日志
 
 - 新增 实现上传文件不限制后缀 [#173](https://github.com/lifei6671/mindoc/issues/173)
