@@ -1,6 +1,6 @@
 ## v0.8 更新日志
 
-- 实现通过SSL、TSL发送邮件
+- 实现通过SSL、TSL发送邮件 [#210](https://github.com/lifei6671/mindoc/issues/210) [#131](https://github.com/lifei6671/mindoc/issues/131)
 - 增加用户真实姓名字段
 - 优化项目列表显示
 - 实现限定文档历史记录数量
