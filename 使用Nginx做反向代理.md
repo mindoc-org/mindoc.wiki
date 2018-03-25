@@ -5,7 +5,7 @@ server {
     listen       80;
     
     #此处应该配置你的域名：
-    server_name  webhook.iminho.me;
+    server_name  doc.iminho.me;
 
     charset utf-8;
     
@@ -15,7 +15,7 @@ server {
     location ~ .*\.(ttf|woff2|eot|otf|map|swf|svg|gif|jpg|jpeg|bmp|png|ico|txt|js|css)$ {
     
         #此处将路径执行 MinDoc 的跟目录
-        root "/var/go/godoc";
+        root "/var/go/mindoc";
         expires 30m;
     }
     
