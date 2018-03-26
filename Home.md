@@ -15,6 +15,8 @@
 - [MinDoc 本地编译](https://github.com/lifei6671/mindoc/wiki/MinDoc-%E7%BC%96%E8%AF%91%E5%AE%89%E8%A3%85)
 - [以服务的方式运行MinDoc](https://github.com/lifei6671/mindoc/wiki/%E4%BB%A5%E6%9C%8D%E5%8A%A1%E7%9A%84%E6%96%B9%E5%BC%8F%E8%BF%90%E8%A1%8CMinDoc)
 - [MinDoc项目导入功能简介](https://github.com/lifei6671/mindoc/wiki/MinDoc%E9%A1%B9%E7%9B%AE%E5%AF%BC%E5%85%A5%E5%8A%9F%E8%83%BD%E7%AE%80%E4%BB%8B)
+- [配合nginx让MinDoc运行在二级子目录](https://github.com/lifei6671/mindoc/wiki/%E9%85%8D%E5%90%88nginx%E8%AE%A9MinDoc%E8%BF%90%E8%A1%8C%E5%9C%A8%E4%BA%8C%E7%BA%A7%E5%AD%90%E7%9B%AE%E5%BD%95)
+
 ----------------------------------
 ### 其他用户分享
 
