@@ -1,11 +1,11 @@
-MinDoc 目前是用 [glide](https://github.com/Masterminds/glide) 管理包，因此，你需要在你的计算机上安装 [glide](https://github.com/Masterminds/glide) 包管理工具。
+MinDoc 目前是用 [dep](https://github.com/golang/dep) 管理包，因此，你需要在你的计算机上安装 [dep](https://github.com/golang/dep) 包管理工具。
 
 下面以 Windows 系统为例：
 
-### 第一步 安装 glide 工具
+### 第一步 安装 gep 工具
 
 ```
-go install github.com/Masterminds/glide
+go get -u github.com/golang/dep/cmd/dep
 ```
 
 ### 第二步 拉取 MinDoc 源码
@@ -25,7 +25,7 @@ go get github.com/lifei6671/mindoc
 这一步需要自备梯子，否则有些包会拉取失败。
 
 ```
-glide update
+dep ensure
 ```
 
 ### 第四步 编译
