@@ -1,3 +1,108 @@
+## v0.10.1 更新日志
+
+- 修复项目导出BUG
+- 修复导入项目代码重复渲染BUG
+- 增加更多控制台日志
+
+**更新方法**
+
+下载编译后的文件解压缩，覆盖到原目录。
+
+执行以下命令：
+
+windows => mindoc_windows_amd64.exe install
+
+linux => ./mindoc_linux_amd64 install
+
+如果看到 Install Successfully! 表示升级成功。
+
+其他配置请看WIKI： https://github.com/lifei6671/mindoc/wiki
+
+**升级前请先备份原程序和数据库。**
+
+## v0.10 更新日志
+
+- 新增Markdown压缩包项目导入
+- 新增超级管理员端设置项目信息
+- 新增不同项目的文档标识可重复
+- 新增设置第一篇文章为项目默认打开的页面
+- 新增备案信息选项
+- 新增项目分享开关
+- 新增MinDoc部署到二级子目录
+- 新增Markdown项目导出
+- 新增文档编辑时间显示
+- 优化历史文档保存逻辑，只有两次文档内容MD5值一致时才保存
+- 优化导出文件的效果
+- 修复Cookie记住登录不生效的BUG
+- 修复超级管理员删除项目失败的BUG
+
+**更新方法**
+
+下载编译后的文件解压缩，覆盖到原目录。
+
+执行以下命令：
+
+windows => mindoc_windows_amd64.exe install
+
+linux => ./mindoc_linux_amd64 install
+
+如果看到 Install Successfully! 表示升级成功。
+
+其他配置请看WIKI： https://github.com/lifei6671/mindoc/wiki
+
+**升级前请先备份原程序和数据库。**
+
+## v0.9 更新日志
+
+- 升级二进制编译golang版本到1.10
+- 增加封面的CDN路径生成
+- 修复部分文字描述错误
+- 优化用户登录状态时可以注册的问题
+- 开启Markdown的数学公式功能
+- 优化首页显示效果
+- 增加文档缓存配置，支持memory、file、redis和memcache
+- 项目封面通过h5的canvas生成
+- 增加项目列表删除项目功能
+- 切换包管理工具为dep并升级部分依赖包到最新版本
+
+**更新方法**
+
+下载编译后的文件解压缩，覆盖到原目录。
+
+执行以下命令：
+
+windows => mindoc_windows_amd64.exe install
+
+linux => ./mindoc_linux_amd64 install
+
+如果看到 Install Successfully! 表示升级成功。
+
+文件导出配置请看WIKI： https://github.com/lifei6671/mindoc/wiki
+
+**升级前请先备份原程序和数据库。**
+
+## v0.8.1 更新日志
+
+- 修复修改密码页面样式错误
+- 修复超级管理员无法修改用户姓名问题
+- 部分页面优化
+
+更新方法
+
+下载编译后的文件解压缩，覆盖到原目录。
+
+执行以下命令：
+
+windows => mindoc_windows_amd64.exe install
+
+linux => ./mindoc_linux_amd64 install
+
+如果看到 Install Successfully! 表示升级成功。
+
+文件导出配置请看WIKI： https://github.com/lifei6671/mindoc/wiki
+
+升级前请先备份原程序和数据库。
+
 ## v0.8 更新日志
 
 - 实现通过SSL、TSL发送邮件 [#210](https://github.com/lifei6671/mindoc/issues/210) [#131](https://github.com/lifei6671/mindoc/issues/131)
