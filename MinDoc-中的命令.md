@@ -64,3 +64,8 @@ MinDoc 支持在Linux和Windows上以服务的方式后台执行，命令如下�
 
 执行服务安装后，会创建一个以 `mindocd` 为服务名的服务。
 
+### 修改用户密码
+
+```
+./mindoc_linux_amd64 password -account admin -password 123456
+```
