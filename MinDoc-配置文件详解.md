@@ -1,7 +1,7 @@
 MinDoc 的配置文件是 ini 格式。说明如下：
 
 ```
-appname = godoc
+appname = mindoc
 # httpaddr = 127.0.0.1
 
 #这里是指 MinDoc 监听的端口号
@@ -52,8 +52,12 @@ avatar=/static/images/headimgurl.jpg
 #默认阅读令牌长度
 token_size=12
 
-#上传文件的后缀
+
+#上传文件的后缀,如果不限制后缀可以设置为 *
 upload_file_ext=txt|doc|docx|xls|xlsx|ppt|pptx|pdf|7z|rar|jpg|jpeg|png|gif
+
+#上传的文件大小限制,如果不填写,默认不限制，单位可以是 GB KB MB
+upload_file_size=10MB
 
 ####################邮件配置######################
 #是否启用邮件
@@ -72,10 +76,21 @@ smtp_port=25
 form_user_name=admin@iminho.me
 #邮件有效期30分钟
 mail_expired=30
+#加密类型NONE 无认证、SSL 加密、LOGIN 普通用户登录
+secure=LOGIN
 
+###############配置导出项目###################
+#同一个项目同时运行导出程序的并行数量，取值1-4之间，取值越大导出速度越快，越占用资源
+export_process_num=1
 
-###############配置PDF生成工具地址，改地址需要配置成你服务器上wkhtmltopdf的绝对路径###################
-wkhtmltopdf=D:/Program Files/wkhtmltopdf/bin/wkhtmltopdf.exe
+#并发导出的项目限制，指同一时间限制的导出项目数量，如果为0则不限制。设置的越大，越占用资源
+export_limit_num=1
+
+#指同时等待导出的任务数量
+export_queue_limit_num=100
+
+#导出项目的缓存目录配置
+export_output_path=./runtime/cache
 
 ###############配置CDN加速##################
 cdn=
