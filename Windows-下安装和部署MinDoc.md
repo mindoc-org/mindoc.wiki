@@ -1,5 +1,7 @@
 **如果你的服务器上没有安装golang程序请手动设置一个环境变量如下：键名为 ZONEINFO，值为MinDoc跟目录下的/lib/time/zoneinfo.zip 绝对路径。**
 
+Windows平台，有时候设置了这个环节变量，还是会启动失败，此时只需要将这个文件放到此位置`C:\go\lib\time\zoneinfo.zip`即可，因为Go在编译时会将这个路径编译进二进制代码中。
+
 如果下载的压缩包中不存在该文件，请从 https://github.com/lifei6671/mindoc/blob/master/lib/time/zoneinfo.zip?raw=true 下载
 
 **第一步 下载可执行文件**
