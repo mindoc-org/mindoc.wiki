@@ -2,6 +2,7 @@
 
 - [Linux 下安装和使用 MinDoc](https://github.com/lifei6671/mindoc/wiki/Linux-%E4%B8%8B%E5%AE%89%E8%A3%85%E5%92%8C%E9%85%8D%E7%BD%AE-MinDoc)
 - [Windows 下安装和使用 MinDoc](https://github.com/lifei6671/mindoc/wiki/Windows-%E4%B8%8B%E5%AE%89%E8%A3%85%E5%92%8C%E9%83%A8%E7%BD%B2MinDoc)
+- [在Docker中运行MinDoc的几点注意事项](https://github.com/lifei6671/mindoc/wiki/%E5%9C%A8Docker%E4%B8%AD%E8%BF%90%E8%A1%8CMinDoc%E7%9A%84%E5%87%A0%E7%82%B9%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A1%B9)
 - [Active Directory/LDAP配置](https://github.com/lifei6671/mindoc/wiki/Active-Directory-LDAP%E9%85%8D%E7%BD%AE)
 - [PDF 导出工具 wkhtmltopdf 的配置（MinDoc 0.6以下版本）](https://github.com/lifei6671/mindoc/wiki/PDF-%E5%AF%BC%E5%87%BA%E5%B7%A5%E5%85%B7-wkhtmltopdf--%E7%9A%84%E9%85%8D%E7%BD%AE)
 - [基于calibre的多格式导出功能配置（MinDoc 0.7以上版本）](https://github.com/lifei6671/mindoc/wiki/%E5%9F%BA%E4%BA%8Ecalibre%E7%9A%84%E5%A4%9A%E6%A0%BC%E5%BC%8F%E5%AF%BC%E5%87%BA%E5%8A%9F%E8%83%BD%E9%85%8D%E7%BD%AE)
