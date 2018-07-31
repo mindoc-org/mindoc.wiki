@@ -5,8 +5,7 @@
 目前准备切换到阿里云镜像托管服务，拉取地址为：
 
 ```
-公网地址:docker pull registry.cn-hangzhou.aliyuncs.com/lifei6671/mindoc-docker
-经典内网:docker pull registry-internal.cn-hangzhou.aliyuncs.com/lifei6671/mindoc-docker
+docker pull registry.cn-hangzhou.aliyuncs.com/mindoc/mindoc:v0.12
 ```
 
 请使用发布的版本号作为标签。非版本号的镜像为测试镜像，可能会不稳定或存在BUG。
