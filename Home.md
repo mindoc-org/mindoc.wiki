@@ -1,3 +1,4 @@
+新版手册： https://www.iminho.me/wiki/docs/mindoc/mindoc-summary.md 
 ### 官方手册
 
 - [Linux 下安装和使用 MinDoc](https://github.com/lifei6671/mindoc/wiki/Linux-%E4%B8%8B%E5%AE%89%E8%A3%85%E5%92%8C%E9%85%8D%E7%BD%AE-MinDoc)
