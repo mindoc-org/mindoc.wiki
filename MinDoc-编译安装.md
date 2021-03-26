@@ -1,15 +1,15 @@
-mindoc 使用go官方的包管理方案go mod, 如果需要编译安装，如果遇到网络问题，推荐您设置GOPROXY环境变量。
+mindoc 使用go官方的包管理方案go mod。因此，请您设置开启GO111MODULE="auto"/"on",如果您的go版本为1.16,则不需要特殊设置，go1.16已经默认开启了module模式。 如果您遇到网络问题，推荐您设置GOPROXY环境变量。
+```bash
+# go env -w GO111MODULE=on (not required when go version >= 1.16)
+go env -w GOPROXY=https://goproxy.cn,direct
+```
 
 ### 第一步 拉取 MinDoc 源码
 
-你需要在你本地 go/src 目录中创建对应的子目录 github.com/lifei6671 ,之后切换到该子目录，举例如下：
-```
-//创建目录
-mkdir E:\go\src\github.com\lifei6671
-//进入该目录
-cd E:\go\src\github.com\lifei6671
-//拉取源码
-go get github.com/lifei6671/mindoc
+选取您想要下载mindoc源码的目录，执行
+```bash
+git clone https://github.com/mindoc-org/mindoc
+cd mindoc
 ```
 
 ### 第二步 更新包（optional）
@@ -18,7 +18,7 @@ mindoc 现在使用go mod, 如果需要更新包， 可以执行
 ```bash
 go get -u
 ```
-**警告**： 不建议您更新包，包更新后可能由于依赖包不遵守semver而导致编译失败或者产生不预期的执行结果！
+**警告**： 不建议您更新包，包更新后可能由于依赖包不遵守semver等其他原因而导致依赖更新失败或者编译失败或者产生不预期的执行结果！
 
 您可以下载后清理依赖（而不是更新包），通过：
 ```bash
