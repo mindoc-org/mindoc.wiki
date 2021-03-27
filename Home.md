@@ -20,6 +20,7 @@
 - [配合nginx让MinDoc运行在二级子目录](https://github.com/lifei6671/mindoc/wiki/%E9%85%8D%E5%90%88nginx%E8%AE%A9MinDoc%E8%BF%90%E8%A1%8C%E5%9C%A8%E4%BA%8C%E7%BA%A7%E5%AD%90%E7%9B%AE%E5%BD%95)
 - [MinDoc备份与迁移](https://github.com/lifei6671/mindoc/wiki/MinDoc%E5%A4%87%E4%BB%BD%E4%B8%8E%E8%BF%81%E7%A7%BB)
 - [MinDoc常见问题及解决方案](https://github.com/lifei6671/mindoc/wiki/MinDoc%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E5%8F%8A%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88)
+- [钉钉H5微应用自动登录配置方法](https://github.com/mindoc-org/mindoc/wiki/%E9%92%89%E9%92%89H5%E5%BE%AE%E5%BA%94%E7%94%A8%E8%87%AA%E5%8A%A8%E7%99%BB%E5%BD%95%E9%85%8D%E7%BD%AE)
 
 
 ----------------------------------
